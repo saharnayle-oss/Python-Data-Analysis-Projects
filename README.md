@@ -1,5 +1,4 @@
 # Python-Data-Analysis-Projects
-# Python Data Analysis Projects
 
 Welcome to my Python Data Analysis Portfolio!
 
