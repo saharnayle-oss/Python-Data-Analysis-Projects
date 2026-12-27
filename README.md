@@ -4,7 +4,7 @@ Welcome to my Python Data Analysis Portfolio!
 
 This repository showcases my hands-on experience in data analysis through practical projects using Python. The projects cover the complete analytical process, from data inspection and cleaning to exploratory data analysis, statistical analysis, visualization, and business insights.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Python
 - Pandas
@@ -13,7 +13,7 @@ This repository showcases my hands-on experience in data analysis through practi
 - Seaborn
 - Jupyter Notebook
 
-## 📊 Projects
+## Projects
 
 ### 1. Mini Project 1 – Advanced Superstore Data Analysis
 
